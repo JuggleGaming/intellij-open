@@ -1,0 +1,22 @@
+{
+    "id": "intellij-open",
+    "name": "IntelliJ Open",
+    "author": "JuggleGaming",
+    "version": "1.0.0",
+    "description": "Adds an \"Open in IntelliJ\" button to the file manager that opens the server in the IntelliJ \"Pelican Panel Integration (unofficial)\" plugin (console, power actions, file editing, deploy).",
+    "category": "plugin",
+    "url": null,
+    "update_url": null,
+    "namespace": "JuggleGaming\\Intellijopen",
+    "class": "IntellijopenPlugin",
+    "panels": [
+        "server"
+    ],
+    "panel_version": "^1.0.0-rc.5",
+    "api_version": 1,
+    "composer_packages": null,
+    "meta": {
+        "status": "enabled",
+        "status_message": null
+    }
+}

@@ -5,8 +5,8 @@
     "version": "1.0.0",
     "description": "Adds an IntelliJ icon button to the file manager that opens the server in the IntelliJ \"Pelican Panel Integration (unofficial)\" plugin (console, power actions, file editing, deploy).",
     "category": "plugin",
-    "url": null,
-    "update_url": null,
+    "url": "https://pelican.dev/plugins/intellij-open",
+    "update_url": "https://pelican.dev/plugins/intellij-open/update.json",
     "namespace": "JuggleGaming\\Intellijopen",
     "class": "IntellijopenPlugin",
     "panels": [

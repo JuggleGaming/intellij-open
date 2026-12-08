@@ -2,11 +2,7 @@
 
 Pelican plugin that adds an IntelliJ icon button to a server's file manager. The button opens the current folder in the IntelliJ plugin "Pelican Panel Integration (unofficial)" and signs the IDE in to the panel automatically.
 
-The IntelliJ plugin is a separate project.
-
-## Installation
-
-Copy the project folder to `<panel>/plugins/intellij-open`.
+The [IntelliJ plugin](https://plugins.jetbrains.com/plugin/37176-pelican-panel-integration-unofficial-) must be installed inside IntelliJ.
 
 Requires Pelican Panel `1.0.0-rc.5` or newer.
 
@@ -17,13 +13,3 @@ Requires Pelican Panel `1.0.0-rc.5` or newer.
 3. If the IDE has no working key for this panel yet, it exchanges the code for a new account API key via `POST /api/intellij-open/exchange` and sends its device name along. Otherwise the code expires unused.
 
 The link never contains a key. Each code works exactly once, and the endpoint is limited to 10 requests per minute. The created keys show up in the panel under Profile → API Keys as "intellij-open <device name>" and can be revoked there.
-
-## Settings
-
-Admin → Plugins → intellij-open → Settings. The values are stored in the panel's `.env`; alternatively set them there directly.
-
-| Option | Env | Default | Meaning |
-|---|---|---|---|
-| `product` | `INTELLIJ_OPEN_PRODUCT` | `idea` | JetBrains IDE the link is sent to (e.g. `phpstorm`) |
-| `code_ttl` | `INTELLIJ_OPEN_CODE_TTL` | `120` | Lifetime of the one-time code in seconds |
-| `key_memo` | `INTELLIJ_OPEN_KEY_MEMO` | `intellij-open {device}` | Name of the created API key; `{device}` is replaced with the IDE's device name, leave it out to omit the name |

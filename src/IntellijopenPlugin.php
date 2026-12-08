@@ -8,6 +8,7 @@ use Filament\Contracts\Plugin;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
 use Filament\Panel;
+use JuggleGaming\Intellijopen\Filament\OpenButton;
 
 class IntellijopenPlugin implements HasPluginSettings, Plugin
 {
@@ -18,7 +19,12 @@ class IntellijopenPlugin implements HasPluginSettings, Plugin
         return 'intellij-open';
     }
 
-    public function register(Panel $panel): void {}
+    public function register(Panel $panel): void
+    {
+        if ($panel->getId() === 'server') {
+            OpenButton::register();
+        }
+    }
 
     public function boot(Panel $panel): void {}
 

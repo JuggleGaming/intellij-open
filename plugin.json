@@ -3,7 +3,7 @@
     "name": "IntelliJ Open",
     "author": "JuggleGaming",
     "version": "1.0.0",
-    "description": "Adds an \"Open in IntelliJ\" button to the file manager that opens the server in the IntelliJ \"Pelican Panel Integration (unofficial)\" plugin (console, power actions, file editing, deploy).",
+    "description": "Adds an IntelliJ icon button to the file manager that opens the server in the IntelliJ \"Pelican Panel Integration (unofficial)\" plugin (console, power actions, file editing, deploy).",
     "category": "plugin",
     "url": null,
     "update_url": null,

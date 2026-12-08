@@ -11,7 +11,7 @@ class HandoffService
 {
     private const CODE_LENGTH = 64;
 
-    public function createLink(User $user, Server $server, string $path, bool $isFile): string
+    public function createLink(User $user, Server $server, string $path): string
     {
         $code = Str::random(self::CODE_LENGTH);
 
@@ -26,7 +26,7 @@ class HandoffService
             'panel' => rtrim((string) config('app.url'), '/'),
             'server' => $server->uuid,
             'path' => $this->normalizePath($path),
-            'type' => $isFile ? 'file' : 'dir',
+            'type' => 'dir',
             'code' => $code,
         ], '', '&', PHP_QUERY_RFC3986);
 

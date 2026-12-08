@@ -1,6 +1,6 @@
 # intellij-open
 
-Pelican plugin that adds an **"Open in IntelliJ"** button to a server's file manager and file editor. The button opens the server (folder or file) in the IntelliJ plugin "Pelican Panel Integration (unofficial)" and signs the IDE in to the panel automatically.
+Pelican plugin that adds an IntelliJ icon button to a server's file manager. The button opens the current folder in the IntelliJ plugin "Pelican Panel Integration (unofficial)" and signs the IDE in to the panel automatically.
 
 The IntelliJ plugin is a separate project.
 

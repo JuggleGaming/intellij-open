@@ -1,6 +1,6 @@
 {
     "id": "intellij-open",
-    "name": "IntelliJ Open",
+    "name": "Open in IntelliJ",
     "author": "JuggleGaming",
     "version": "1.0.0",
     "description": "Adds an IntelliJ icon button to the file manager that opens the server in the IntelliJ \"Pelican Panel Integration (unofficial)\" plugin (console, power actions, file editing, deploy).",
